@@ -190,8 +190,7 @@ Richards, Alison Heppenstall, Rachel A. Oldroyd, Victoria Barr, and Roger Beecha
 
 If you use this code or its outputs, please cite:
 
-> Idehen, E. (2026). *ADHD Prescribing in England During the 2023 Medicines Shortage: A Descriptive Analysis
-> Using OpenPrescribing Data.* HDR UK Internship Project, London School of Hygiene & Tropical Medicine.
+> Idehen, E. (2026) “ADHD Prescribing in England During the 2023 Medicines Shortage”. Zenodo. Available at: https://doi.org/10.5281/zenodo.22030253.
 
 ## References
 
